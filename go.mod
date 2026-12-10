@@ -1,6 +1,6 @@
 module go.nathanmartins.sh/k8s-yaml-extract
 
-go 1.27.0
+go 1.27.5
 
 require (
 	github.com/spf13/cobra v1.10.2
